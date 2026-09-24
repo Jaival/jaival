@@ -1,47 +1,86 @@
-<h1>Hi 👋, I'm Jaival Saija</h1>
-<h3>A passionate DevOps Engineer and developer from India</h3>
+<div align="center">
 
-# 💫 About Me:
-- 🔭 I’m currently working on [Taskly](https://github.com/Jaival/), [Notes](https://github.com/Jaival/Notes).
-- 🌱 I’m currently learning **AWS**, **Typescript, React, NextJS**.
-- 💬 Ask me about **DevOps, Cloud**.
+# Hi, I'm Jaival Saija 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jaivalsaija) 
-
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Badge Name](https://img.shields.io/badge/tRPC-%232596BE.svg?style=for-the-badge&logo=tRPC&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![PlanetScale](https://img.shields.io/badge/planetscale-%23000000.svg?style=for-the-badge&logo=planetscale&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Battle.net](https://img.shields.io/badge/battle.net-%2300AEFF.svg?style=for-the-badge&logo=battle.net&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Square Enix](https://img.shields.io/badge/SquareEnix-%23ED1C24.svg?style=for-the-badge&logo=SquareEnix&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=jaival&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=jaival&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jaival&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://visitcount.itsvg.in/api?id=jaival&icon=3&color=1)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-<!-- <h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/jaival469" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="jaival469" height="30" width="40" />
+<a href="https://jaivalsaija.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=DevOps+Engineer+%7C+AWS+Cloud+%26+Security;M.Sc.+Computer+Science+%40+RPTU+Kaiserslautern;I+build+apps+and+the+pipelines+that+ship+them" alt="DevOps Engineer | AWS Cloud & Security" />
 </a>
-<a href="https://www.linkedin.com/in/jaivalsaija/" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jaival-saija" height="30" width="40" />
-</a>
+
+<p>
+  <a href="https://jaivalsaija.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/jaivalsaija"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:saijajaival@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Kaiserslautern,_DE-2EA043?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Kaiserslautern, Germany" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+</div>
 
-[![My Skills](https://skillicons.dev/icons?i=aws,firebase,docker,dart,flutter,python,next,tailwind,typescript,idea,vscode)](https://skillicons.dev)
+## About me
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=jaival&show_icons=true&theme=dark&locale=en&layout=compact" alt="jaival" /></p>
+I'm a DevOps engineer from India, now in Germany doing my M.Sc. in Computer Science at RPTU Kaiserslautern, where I focus on distributed systems and network security.
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=jaival&show_icons=true&theme=dark&locale=en" alt="jaival" /></p>
+Before that I spent a year at Maven Infosoft running AWS infrastructure for a .NET CMS across dev, stage and production. I was usually the one on the alert channel: I resolved 50+ incidents in my first six months, rewrote our maintenance SOPs (20% less time spent on updates) and wrote the deployment runbooks that cut new-developer onboarding by 30%.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jaival&theme=dark" alt="jaival" /></p>
+I like deployments that are boring, least-privilege IAM, and explaining infrastructure to people who don't want to think about infrastructure. On the side I build full-stack and mobile apps, mostly to have something real to deploy.
 
-[![roadmap.sh](https://api.roadmap.sh/v1-badge/wide/64ae5a6f424d6b2509971bbd?variant=dark)](https://roadmap.sh) -->
+- 🔭 Building **NextGleis** and **NextToBinge** (below)
+- 🌱 Going deeper on **Terraform**, **AWS guardrails** (SCPs, Organizations) and **shift-left security in CI**
+- 💬 Ask me about **AWS, CI/CD, networking, or why your container won't start**
+- 🗣️ English (C1), Hindi & Gujarati (native), German (A1, working on it)
+
+## 🚀 Current projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jaival/NextGleis">🚆 NextGleis</a></h3>
+      <p>An Android departure board for German buses and trains. Search a stop, see live departures with delays and platform changes, hide the lines you don't care about, and pin your regular stops to the home screen.</p>
+      <p>A small serverless proxy sits between the app and Deutsche Bahn's Timetables API, turning its XML into clean JSON and keeping the API keys off the device.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
+        <img src="https://img.shields.io/badge/Zustand-433E38?style=flat-square" alt="Zustand" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Jaival/nexttobinge">🍿 NextToBinge</a></h3>
+      <p>One place to find your next movie, drama or anime. Search all three at once, browse what's trending, and keep as many watchlists as you like, with each title marked as plan to watch, watching or watched.</p>
+      <p>Movies and TV come from TMDB, anime from AniList's GraphQL API.</p>
+      <p><a href="https://nexttobinge.vercel.app"><b>▶ Live demo</b></a></p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+        <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
+        <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white" alt="Clerk" />
+        <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Tech stack
+
+**Cloud & DevOps**
+
+[![Cloud & DevOps](https://skillicons.dev/icons?i=aws,gcp,docker,terraform,githubactions,linux,bash,vercel&perline=8)](https://skillicons.dev)
+
+**Code & Data**
+
+[![Code & Data](https://skillicons.dev/icons?i=py,ts,js,react,nextjs,tailwind,flutter,dart,firebase,supabase,postgres,mysql&perline=12)](https://skillicons.dev)
+
+## 📜 Certifications
+
+![AWS Academy Cloud Foundations](https://img.shields.io/badge/AWS_Academy-Cloud_Foundations-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Google Cloud Platform Fundamentals](https://img.shields.io/badge/Google_Cloud-Platform_Fundamentals-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Cisco CCNA](https://img.shields.io/badge/Cisco_CCNA-Introduction_to_Networks-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+
+## 📊 GitHub stats
+
+<div align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jaival&theme=github_dark" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jaival&theme=github_dark" alt="Most used languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=Jaival&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+</div>
