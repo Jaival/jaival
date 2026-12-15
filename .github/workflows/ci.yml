@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run tests against committed assets
+        run: node --test scripts/generate.test.mjs
+      - name: Verify offline generation is deterministic and valid
+        run: |
+          node scripts/generate.mjs --offline
+          node --test scripts/generate.test.mjs
+          sha256sum README.md assets/*.svg > /tmp/run1.sha256
+          node scripts/generate.mjs --offline
+          sha256sum -c /tmp/run1.sha256

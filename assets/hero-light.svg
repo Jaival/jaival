@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="352" viewBox="0 0 860 352" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Jaival Saija — Push to main. Let the pipeline ship it.</title>
+  <desc id="hero-desc">DevOps engineer and M.Sc. Computer Science student at RPTU Kaiserslautern. Open to working student or junior DevOps and cloud roles in Germany.</desc>
+  <style>
+    @keyframes blink { 50% { opacity: 0; } }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+
+  <!-- Frame -->
+  <rect x="0.5" y="0.5" width="859" height="351" rx="8" fill="#f6f8fb" stroke="#dce2ea" />
+
+  <!-- Terminal top bar -->
+  <line x1="1" y1="46" x2="859" y2="46" stroke="#dce2ea" />
+  <text x="28" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5">
+    <tspan font-weight="700" fill="#1f5fb8">jaival</tspan><tspan fill="#4a5462">@</tspan><tspan font-weight="700" fill="#1f5fb8">github</tspan><tspan fill="#4a5462">:</tspan><tspan fill="#0f141a">~/Jaival</tspan><tspan fill="#4a5462">$</tspan>
+  </text>
+  <rect class="cursor" x="227" y="16" width="8" height="15" rx="1" fill="#1f5fb8" />
+
+  <circle cx="696" cy="24" r="3.5" fill="#2a7448" />
+  <text x="708" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#4a5462">open to work · DE</text>
+
+  <!-- Editorial kicker & two-line headline -->
+  <text x="28" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1.3" fill="#4a5462">~/JAIVAL · OPEN TO WORK · WORKING STUDENT OR JUNIOR · GERMANY</text>
+
+  <text x="28" y="127" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#0f141a">Push to main.</text>
+  <text x="28" y="173" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#1f5fb8">Let the pipeline ship it.</text>
+
+  <!-- Left column: deck + site anchor -->
+  <text x="28" y="220" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4a5462">Jaival Saija — DevOps engineer doing my M.Sc. in CS</text>
+  <text x="28" y="242" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4a5462">at RPTU Kaiserslautern. AWS in production, GitHub</text>
+  <text x="28" y="264" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4a5462">Actions on every repo, and a local kind lab on the side.</text>
+  <line x1="28" y1="296" x2="472" y2="296" stroke="#dce2ea" />
+  <text x="28" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5c6675">
+    <tspan fill="#1f5fb8">$</tspan> echo &quot;jaivalsaija.dev · Kaiserslautern, Germany&quot;
+  </text>
+
+  <!-- Right column: cat status -->
+  <line x1="502" y1="202" x2="502" y2="324" stroke="#dce2ea" />
+  <text x="518" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#4a5462">
+    <tspan fill="#1f5fb8">$</tspan> cat status
+  </text>
+  <text x="518" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0f141a">role</text>
+  <text x="578" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4a5462">Working student / junior · DevOps</text>
+  <text x="518" y="263" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0f141a">hours</text>
+  <text x="578" y="263" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4a5462">20 h/wk semester · 40 h/wk breaks</text>
+  <text x="518" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0f141a">permit</text>
+  <text x="578" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4a5462">§16b AufenthG · valid to 07/2028</text>
+  <text x="518" y="309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0f141a">start</text>
+  <text x="578" y="309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#4a5462">Immediately · anywhere in Germany</text>
+</svg>

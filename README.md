@@ -1,86 +1,84 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Jaival Saija — Push to main. Let the pipeline ship it." src="./assets/hero-dark.svg" width="100%">
+</picture>
 
-# Hi, I'm Jaival Saija 👋
-
-<a href="https://jaivalsaija.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=DevOps+Engineer+%7C+AWS+Cloud+%26+Security;M.Sc.+Computer+Science+%40+RPTU+Kaiserslautern;I+build+apps+and+the+pipelines+that+ship+them" alt="DevOps Engineer | AWS Cloud & Security" />
-</a>
-
-<p>
-  <a href="https://jaivalsaija.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/jaivalsaija"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:saijajaival@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Kaiserslautern,_DE-2EA043?style=flat-square&logo=googlemaps&logoColor=white" alt="Based in Kaiserslautern, Germany" />
+<p align="center">
+  <a href="https://www.jaivalsaija.dev"><code>jaivalsaija.dev</code></a> &nbsp;·&nbsp;
+  <a href="https://www.jaivalsaija.dev/cv.pdf"><code>cv.pdf</code></a> &nbsp;·&nbsp;
+  <a href="https://www.jaivalsaija.dev/projects"><code>projects</code></a> &nbsp;·&nbsp;
+  <a href="https://www.jaivalsaija.dev/blog"><code>blog</code></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/jaivalsaija/"><code>linkedin</code></a> &nbsp;·&nbsp;
+  <a href="mailto:saijajaival@gmail.com"><code>saijajaival@gmail.com</code></a>
 </p>
 
-</div>
+---
 
-## About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipelines-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipelines-light.svg">
+  <img alt="Repository CI and release pipelines" src="./assets/pipelines-dark.svg" width="100%">
+</picture>
 
-I'm a DevOps engineer from India, now in Germany doing my M.Sc. in Computer Science at RPTU Kaiserslautern, where I focus on distributed systems and network security.
+<br>
 
-Before that I spent a year at Maven Infosoft running AWS infrastructure for a .NET CMS across dev, stage and production. I was usually the one on the alert channel: I resolved 50+ incidents in my first six months, rewrote our maintenance SOPs (20% less time spent on updates) and wrote the deployment runbooks that cut new-developer onboarding by 30%.
+| Repository | What it does | CI |
+| :--- | :--- | :--- |
+| [**jobhunt-agent**](https://github.com/Jaival/jobhunt-agent) · [setup guide](https://www.jaivalsaija.dev/blog/jobhunt-agent-setup)<br><sub>Claude Code · MCP · Python</sub> | Daily job-search agent with untrusted-input guardrails and a Python builder that enforces CV/letter rules. | [![tests](https://github.com/Jaival/jobhunt-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/Jaival/jobhunt-agent/actions/workflows/tests.yml) |
+| [**mdgloss**](https://github.com/Jaival/mdgloss)<br><sub>Tauri 2 · Rust · React · TypeScript</sub> | Reader-first markdown app: highlight, comment, and bookmark without modifying the underlying files. | [![CI](https://github.com/Jaival/mdgloss/actions/workflows/ci.yml/badge.svg)](https://github.com/Jaival/mdgloss/actions/workflows/ci.yml) |
+| [**react-rough-notation**](https://github.com/Jaival/react-rough-notation) · [npm](https://www.npmjs.com/package/@jaivalsaija/react-rough-notation)<br><sub>React · TypeScript · GitHub Actions · OIDC</sub> | Maintained React wrapper for Rough Notation. Published to npm via OIDC trusted publishing — zero stored tokens. | [![CI](https://github.com/Jaival/react-rough-notation/actions/workflows/ci.yml/badge.svg)](https://github.com/Jaival/react-rough-notation/actions/workflows/ci.yml) |
+| [**jaivalsaija.dev**](https://github.com/Jaival/jaivalsaija) · [how it ships](https://www.jaivalsaija.dev/site)<br><sub>Next.js 16 · TypeScript · MDX · Vercel</sub> | Portfolio and database-free MDX blog. Four WCAG-tested colour families, light and dark, shipped on git push. | [![CI](https://github.com/Jaival/jaivalsaija/actions/workflows/ci.yml/badge.svg)](https://github.com/Jaival/jaivalsaija/actions/workflows/ci.yml) |
+| [**NextGleis**](https://github.com/Jaival/NextGleis)<br><sub>Expo · React Native · TypeScript · Vercel</sub> | Android departure board for German transit with a serverless proxy turning DB XML into JSON. | [![CI](https://github.com/Jaival/NextGleis/actions/workflows/ci.yml/badge.svg)](https://github.com/Jaival/NextGleis/actions/workflows/ci.yml) |
+| [**payably**](https://github.com/Jaival/payably) · [live site](https://invoicely-roan.vercel.app)<br><sub>Next.js · Postgres (Neon) · Drizzle · Docker</sub> | Invoicing SaaS for freelancers (formerly Invoicely) with multi-stage Docker, schema checks, and Playwright e2e. | [![CI](https://github.com/Jaival/payably/actions/workflows/ci.yml/badge.svg)](https://github.com/Jaival/payably/actions/workflows/ci.yml) |
+| [**kubernetes-learning-lab**](https://github.com/Jaival/kubernetes-learning-lab)<br><sub>kind · kubectl · Helm · Prometheus · Argo CD</sub> | Fourteen hands-on modules on a local three-node kind cluster, from Pods and Gateway API to GitOps. | `planned` |
 
-I like deployments that are boring, least-privilege IAM, and explaining infrastructure to people who don't want to think about infrastructure. On the side I build full-stack and mobile apps, mostly to have something real to deploy.
+---
 
-- 🔭 Building **NextGleis** and **NextToBinge** (below)
-- 🌱 Going deeper on **Terraform**, **AWS guardrails** (SCPs, Organizations) and **shift-left security in CI**
-- 💬 Ask me about **AWS, CI/CD, networking, or why your container won't start**
-- 🗣️ English (C1), Hindi & Gujarati (native), German (A1, working on it)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg">
+  <img alt="GitHub contribution telemetry and language breakdown" src="./assets/telemetry-dark.svg" width="100%">
+</picture>
 
-## 🚀 Current projects
+---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Jaival/NextGleis">🚆 NextGleis</a></h3>
-      <p>An Android departure board for German buses and trains. Search a stop, see live departures with delays and platform changes, hide the lines you don't care about, and pin your regular stops to the home screen.</p>
-      <p>A small serverless proxy sits between the app and Deutsche Bahn's Timetables API, turning its XML into clean JSON and keeping the API keys off the device.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
-        <img src="https://img.shields.io/badge/Zustand-433E38?style=flat-square" alt="Zustand" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Jaival/nexttobinge">🍿 NextToBinge</a></h3>
-      <p>One place to find your next movie, drama or anime. Search all three at once, browse what's trending, and keep as many watchlists as you like, with each title marked as plan to watch, watching or watched.</p>
-      <p>Movies and TV come from TMDB, anime from AniList's GraphQL API.</p>
-      <p><a href="https://nexttobinge.vercel.app"><b>▶ Live demo</b></a></p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-        <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
-        <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white" alt="Clerk" />
-        <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
-      </p>
-    </td>
-  </tr>
-</table>
+### `$ git log --reverse story.md`
 
-## 🛠️ Tech stack
+| Commit | Where | Note |
+| :--- | :--- | :--- |
+| `2017–2021` | **Ganpat University** | B.Tech CSE (Cloud-Based Applications), CGPA 8.67 (top 10%). Handled infra, CI/CD, and DBs on final-year projects. |
+| `2021–2022` | **Maven Infosoft** | Junior DevOps Engineer running AWS (7 EC2 servers across Dev/Stage/Prod). Resolved 50+ incidents in 6 months, cut RDS storage cost ~90% (io1 → gp2 → Aurora Serverless), cut onboarding 30% with runbooks. |
+| `2023–now` | **RPTU Kaiserslautern** | M.Sc. Computer Science (Distributed Systems & Network Security, expected 09/2027). |
+| `HEAD → main` | **Now** | Shipping projects with automated CI, guarded LLM workflows, and a 14-module Kubernetes lab on a local kind cluster. |
 
-**Cloud & DevOps**
+---
 
-[![Cloud & DevOps](https://skillicons.dev/icons?i=aws,gcp,docker,terraform,githubactions,linux,bash,vercel&perline=8)](https://skillicons.dev)
+### `$ git log --oneline -4 blog/`
 
-**Code & Data**
+| Date | Kind | Entry |
+| :--- | :--- | :--- |
+| `2026-11-24` | `release` | [jobhunt-agent v2.0.0: ATS keywords, and daily runs that carry less](https://www.jaivalsaija.dev/blog/jobhunt-agent-v2-0-0) |
+| `2026-11-07` | `post` | [Dockerizing Invoicely: a 3.74 GB image down to 453 MB](https://www.jaivalsaija.dev/blog/dockerizing-invoicely) |
+| `2026-10-26` | `post` | [Publishing to npm with no token: trusted publishing over OIDC](https://www.jaivalsaija.dev/blog/npm-trusted-publishing) |
+| `2026-10-22` | `post` | [Setting up jobhunt-agent, my daily job-search routine](https://www.jaivalsaija.dev/blog/jobhunt-agent-setup) |
 
-[![Code & Data](https://skillicons.dev/icons?i=py,ts,js,react,nextjs,tailwind,flutter,dart,firebase,supabase,postgres,mysql&perline=12)](https://skillicons.dev)
+<sub>More writing on <a href="https://www.jaivalsaija.dev/blog">jaivalsaija.dev/blog</a> · <a href="https://www.jaivalsaija.dev/blog/rss.xml">RSS</a></sub>
 
-## 📜 Certifications
+---
 
-![AWS Academy Cloud Foundations](https://img.shields.io/badge/AWS_Academy-Cloud_Foundations-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Google Cloud Platform Fundamentals](https://img.shields.io/badge/Google_Cloud-Platform_Fundamentals-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Cisco CCNA](https://img.shields.io/badge/Cisco_CCNA-Introduction_to_Networks-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+### `$ cat stack.env`
 
-## 📊 GitHub stats
+| Area | Tools |
+| :--- | :--- |
+| **Cloud** | AWS (EC2, S3, IAM, VPC, CloudWatch) · Firebase · Vercel |
+| **CI/CD & IaC** | GitHub Actions (OIDC, CodeQL, release automation) · Git · Terraform (basics) |
+| **Containers & K8s** | Docker (multi-stage, Compose) · kind, kubectl *(learning: Helm, Prometheus, Grafana, Argo CD)* |
+| **Linux & Scripting** | Linux administration · Bash · Python · cron |
+| **Network & Security** | VPC segmentation · least-privilege IAM · subnetting · routing |
+| **Code & Data** | TypeScript · Python · Node.js · React / Next.js · Rust (Tauri) · PostgreSQL · MySQL |
+| **Certifications** | AWS Cloud Quest: Generative AI Practitioner · AWS Academy Cloud Foundations · GCP Fundamentals · Cisco CCNA (Intro) |
 
-<div align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jaival&theme=github_dark" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jaival&theme=github_dark" alt="Most used languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=Jaival&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</div>
+---
+
+<sub><code>~/.build</code> · auto-synced via GitHub Actions · theme mirrors <a href="https://www.jaivalsaija.dev">jaivalsaija.dev</a> (Ice light &amp; dark) · <a href="https://www.jaivalsaija.dev/cv">full CV</a></sub>

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="548" viewBox="0 0 860 548" role="img" aria-labelledby="pipe-title pipe-desc">
+  <title id="pipe-title">Jaival Saija — Repository CI and release pipelines</title>
+  <desc id="pipe-desc">Build, test, and release pipeline stages across seven GitHub repositories with live CI status.</desc>
+
+  <rect x="0.5" y="0.5" width="859" height="547" rx="8" fill="#0b0d10" stroke="#1e232b" />
+
+  <!-- Top bar -->
+  <text x="28" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#aab3bf">
+    <tspan fill="#7db4ff">$</tspan> gh run list --pipelines
+  </text>
+  <text x="832" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7fc08a">✓ 6 / 6 ci passing on main</text>
+
+  <!-- Row 01: jobhunt-agent -->
+  <line x1="1" y1="48" x2="859" y2="48" stroke="#1e232b" />
+  <text x="28" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#7db4ff">01</text>
+  <text x="56" y="72"><tspan font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e8edf3">jobhunt-agent</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">  ·  agent</tspan></text>
+  <text x="832" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
+    <tspan fill="#7fc08a">✓ v2.0.1 released</tspan><tspan fill="#7d8896"> · c247f8e</tspan>
+  </text>
+  <rect x="56" y="84" width="95" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="104" y="99" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">pytest · e2e</text>
+  <text x="189" y="99" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→ local →</text>
+  <rect x="225" y="84" width="140" height="22" rx="4" fill="#13233a" stroke="#7db4ff" />
+  <text x="295" y="99" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7db4ff">daily scheduled run</text>
+
+  <!-- Row 02: mdgloss -->
+  <line x1="1" y1="118" x2="859" y2="118" stroke="#1e232b" />
+  <text x="28" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#7db4ff">02</text>
+  <text x="56" y="142"><tspan font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e8edf3">mdgloss</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">  ·  desktop</tspan></text>
+  <text x="832" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
+    <tspan fill="#7fc08a">✓ ci passing</tspan><tspan fill="#7d8896"> · c017e93</tspan>
+  </text>
+  <rect x="56" y="154" width="146" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="129" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">lint · types · tests</text>
+  <text x="215" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→</text>
+  <rect x="225" y="154" width="95" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="273" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">fmt · clippy</text>
+  <text x="352" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→ tag →</text>
+  <rect x="381" y="154" width="127" height="22" rx="4" fill="#13233a" stroke="#7db4ff" />
+  <text x="445" y="169" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7db4ff">macOS &amp; Win draft</text>
+
+  <!-- Row 03: react-rough-notation -->
+  <line x1="1" y1="188" x2="859" y2="188" stroke="#1e232b" />
+  <text x="28" y="212" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#7db4ff">03</text>
+  <text x="56" y="212"><tspan font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e8edf3">react-rough-notation</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">  ·  npm</tspan></text>
+  <text x="832" y="212" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
+    <tspan fill="#7fc08a">✓ ci passing</tspan><tspan fill="#7d8896"> · 12a091d</tspan>
+  </text>
+  <rect x="56" y="224" width="108" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="110" y="239" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">tests · CodeQL</text>
+  <text x="199" y="239" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→ bump →</text>
+  <rect x="232" y="224" width="140" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="302" y="239" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">npm OIDC provenance</text>
+  <text x="385" y="239" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→</text>
+  <rect x="395" y="224" width="63" height="22" rx="4" fill="#13233a" stroke="#7db4ff" />
+  <text x="427" y="239" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7db4ff">git tag</text>
+
+  <!-- Row 04: jaivalsaija.dev -->
+  <line x1="1" y1="258" x2="859" y2="258" stroke="#1e232b" />
+  <text x="28" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#7db4ff">04</text>
+  <text x="56" y="282"><tspan font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e8edf3">jaivalsaija.dev</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">  ·  web</tspan></text>
+  <text x="832" y="282" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
+    <tspan fill="#7fc08a">✓ ci passing</tspan><tspan fill="#7d8896"> · 144226e</tspan>
+  </text>
+  <rect x="56" y="294" width="146" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="129" y="309" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">types · lint · tests</text>
+  <text x="215" y="309" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→</text>
+  <rect x="225" y="294" width="101" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="276" y="309" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">CodeQL · LHCI</text>
+  <text x="364" y="309" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→ merge →</text>
+  <rect x="400" y="294" width="89" height="22" rx="4" fill="#13233a" stroke="#7db4ff" />
+  <text x="445" y="309" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7db4ff">Vercel prod</text>
+
+  <!-- Row 05: NextGleis -->
+  <line x1="1" y1="328" x2="859" y2="328" stroke="#1e232b" />
+  <text x="28" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#7db4ff">05</text>
+  <text x="56" y="352"><tspan font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e8edf3">NextGleis</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">  ·  android</tspan></text>
+  <text x="832" y="352" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
+    <tspan fill="#7fc08a">✓ ci passing</tspan><tspan fill="#7d8896"> · aea81bb</tspan>
+  </text>
+  <rect x="56" y="364" width="152" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="132" y="379" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">types · tests · audit</text>
+  <text x="246" y="379" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→ merge →</text>
+  <rect x="282" y="364" width="89" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="327" y="379" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">proxy smoke</text>
+  <text x="403" y="379" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→ tag →</text>
+  <rect x="432" y="364" width="63" height="22" rx="4" fill="#13233a" stroke="#7db4ff" />
+  <text x="464" y="379" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7db4ff">EAS APK</text>
+
+  <!-- Row 06: payably -->
+  <line x1="1" y1="398" x2="859" y2="398" stroke="#1e232b" />
+  <text x="28" y="422" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#7db4ff">06</text>
+  <text x="56" y="422"><tspan font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e8edf3">payably</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">  ·  web</tspan></text>
+  <text x="832" y="422" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
+    <tspan fill="#7fc08a">✓ ci passing</tspan><tspan fill="#7d8896"> · a4cf1a8</tspan>
+  </text>
+  <rect x="56" y="434" width="121" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="117" y="449" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">lint · unit · db</text>
+  <text x="190" y="449" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→</text>
+  <rect x="200" y="434" width="108" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
+  <text x="254" y="449" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">Playwright e2e</text>
+  <text x="346" y="449" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→ build →</text>
+  <rect x="382" y="434" width="101" height="22" rx="4" fill="#13233a" stroke="#7db4ff" />
+  <text x="433" y="449" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7db4ff">Neon + Vercel</text>
+
+  <!-- Row 07: kubernetes-learning-lab -->
+  <line x1="1" y1="468" x2="859" y2="468" stroke="#1e232b" />
+  <text x="28" y="492" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#7db4ff">07</text>
+  <text x="56" y="492"><tspan font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e8edf3">kubernetes-learning-lab</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">  ·  course</tspan></text>
+  <text x="832" y="492" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
+    <tspan fill="#aab3bf">○ in progress</tspan><tspan fill="#7d8896"></tspan>
+  </text>
+  <rect x="56" y="504" width="108" height="22" rx="4" fill="none" stroke="#1e232b" stroke-dasharray="4 3" />
+  <text x="110" y="519" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#aab3bf">GitHub Actions</text>
+  <text x="177" y="519" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">→</text>
+  <rect x="187" y="504" width="133" height="22" rx="4" fill="none" stroke="#1e232b" stroke-dasharray="4 3" />
+  <text x="254" y="519" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#aab3bf">Argo CD · capstone</text>
+  <text x="330" y="519" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">planned</text>
+</svg>

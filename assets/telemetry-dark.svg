@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="256" viewBox="0 0 860 256" role="img" aria-labelledby="tel-title tel-desc">
+  <title id="tel-title">Jaival Saija — GitHub activity telemetry</title>
+  <desc id="tel-desc">1,830 contributions in the last 12 months across 34 public repositories.</desc>
+
+  <rect x="0.5" y="0.5" width="859" height="255" rx="8" fill="#0b0d10" stroke="#1e232b" />
+
+  <!-- Top bar -->
+  <line x1="1" y1="46" x2="859" y2="46" stroke="#1e232b" />
+  <text x="28" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#aab3bf">
+    <tspan fill="#7db4ff">$</tspan> gh api /users/Jaival --telemetry
+  </text>
+  <text x="832" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#7d8896">12-month window · 34 public repos</text>
+
+  <!-- 4 KPI columns -->
+  
+  <text x="28" y="88" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#e8edf3">1,830</text>
+  <text x="28" y="109" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#aab3bf">CONTRIBUTIONS (12M)</text>
+<line x1="215" y1="60" x2="215" y2="112" stroke="#1e232b" />
+  <text x="229" y="88" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#e8edf3">1,300</text>
+  <text x="229" y="109" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#aab3bf">COMMITS (12M)</text>
+<line x1="416" y1="60" x2="416" y2="112" stroke="#1e232b" />
+  <text x="430" y="88" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#e8edf3">407</text>
+  <text x="430" y="109" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#aab3bf">PULL REQUESTS</text>
+<line x1="617" y1="60" x2="617" y2="112" stroke="#1e232b" />
+  <text x="631" y="88" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.6" fill="#7fc08a">6 / 6</text>
+  <text x="631" y="109" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.8" fill="#aab3bf">TRACKED CI ON MAIN</text>
+
+  <!-- Lower split -->
+  <line x1="1" y1="128" x2="859" y2="128" stroke="#1e232b" />
+  <line x1="498" y1="128" x2="498" y2="255" stroke="#1e232b" />
+
+  <!-- Left: 16-week cadence -->
+  <text x="28" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">
+    <tspan fill="#7db4ff">$</tspan> git log --since=&quot;16w&quot; --weekly
+  </text>
+  <text x="474" y="152" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">peak 266/wk</text>
+
+  <line x1="28" y1="229" x2="474" y2="229" stroke="#1e232b" />
+  <rect x="28" y="224" width="22" height="4" rx="2" fill="#7d8896" />
+  <rect x="56" y="224" width="22" height="4" rx="2" fill="#7d8896" />
+  <rect x="84" y="224" width="22" height="4" rx="2" fill="#7d8896" />
+  <rect x="112" y="224" width="22" height="4" rx="2" fill="#7d8896" />
+  <rect x="140" y="214" width="22" height="14" rx="2" fill="#5386c7" />
+  <rect x="168" y="214" width="22" height="14" rx="2" fill="#5386c7" />
+  <rect x="196" y="211" width="22" height="17" rx="2" fill="#5386c7" />
+  <rect x="224" y="176" width="22" height="52" rx="2" fill="#7db4ff" />
+  <rect x="252" y="189" width="22" height="39" rx="2" fill="#7db4ff" />
+  <rect x="280" y="178" width="22" height="50" rx="2" fill="#7db4ff" />
+  <rect x="308" y="182" width="22" height="46" rx="2" fill="#7db4ff" />
+  <rect x="336" y="197" width="22" height="31" rx="2" fill="#5386c7" />
+  <rect x="364" y="204" width="22" height="24" rx="2" fill="#5386c7" />
+  <rect x="392" y="200" width="22" height="28" rx="2" fill="#5386c7" />
+  <rect x="420" y="212" width="22" height="16" rx="2" fill="#5386c7" />
+  <rect x="448" y="212" width="22" height="16" rx="2" fill="#5386c7" />
+  <text x="28" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7d8896">08-30</text>
+  <text x="474" y="244" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#7d8896">12-13</text>
+
+  <!-- Right: Languages -->
+  <text x="518" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">
+    <tspan fill="#7db4ff">$</tspan> ls --languages
+  </text>
+  <text x="832" y="152" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7d8896">by source repos</text>
+
+  <rect x="518" y="170" width="122" height="8" rx="2" fill="#7db4ff" />
+  <rect x="642" y="170" width="101" height="8" rx="0" fill="#5386c7" />
+  <rect x="745" y="170" width="40" height="8" rx="0" fill="#7fc08a" />
+  <rect x="787" y="170" width="31" height="8" rx="0" fill="#b9c6d6" />
+  <rect x="820" y="170" width="12" height="8" rx="2" fill="#6e7a8a" />
+  <rect x="518" y="192" width="8" height="8" rx="2" fill="#7db4ff" />
+  <text x="532" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e8edf3">Rust</text>
+  <text x="666" y="200" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">40%</text>
+  <rect x="684" y="192" width="8" height="8" rx="2" fill="#5386c7" />
+  <text x="698" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e8edf3">TypeScript</text>
+  <text x="832" y="200" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">33%</text>
+  <rect x="518" y="211" width="8" height="8" rx="2" fill="#7fc08a" />
+  <text x="532" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e8edf3">Dart</text>
+  <text x="666" y="219" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">13%</text>
+  <rect x="684" y="211" width="8" height="8" rx="2" fill="#b9c6d6" />
+  <text x="698" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e8edf3">Python</text>
+  <text x="832" y="219" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">10%</text>
+  <rect x="518" y="230" width="8" height="8" rx="2" fill="#6e7a8a" />
+  <text x="532" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#e8edf3">Java</text>
+  <text x="666" y="238" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">4%</text>
+</svg>
