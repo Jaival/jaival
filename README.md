@@ -58,7 +58,7 @@
 
 | Date | Kind | Entry |
 | :--- | :--- | :--- |
-| `2026-11-24` | `release` | [jobhunt-agent v2.0.0: ATS keywords, and daily runs that carry less](https://www.jaivalsaija.dev/blog/jobhunt-agent-v2-0-0) |
+| `2026-12-29` | `release` | [jobhunt-agent v2.1.0: every good job drafted, and every answer counted](https://www.jaivalsaija.dev/blog/jobhunt-agent-v2-1-0) |
 | `2026-11-07` | `post` | [Dockerizing Invoicely: a 3.74 GB image down to 453 MB](https://www.jaivalsaija.dev/blog/dockerizing-invoicely) |
 | `2026-10-26` | `post` | [Publishing to npm with no token: trusted publishing over OIDC](https://www.jaivalsaija.dev/blog/npm-trusted-publishing) |
 | `2026-10-22` | `post` | [Setting up jobhunt-agent, my daily job-search routine](https://www.jaivalsaija.dev/blog/jobhunt-agent-setup) |

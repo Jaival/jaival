@@ -15,7 +15,7 @@
   <text x="28" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#7db4ff">01</text>
   <text x="56" y="72"><tspan font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e8edf3">jobhunt-agent</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">  ·  agent</tspan></text>
   <text x="832" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
-    <tspan fill="#7fc08a">✓ v2.0.1 released</tspan><tspan fill="#7d8896"> · c247f8e</tspan>
+    <tspan fill="#7fc08a">✓ v2.1.0 released</tspan><tspan fill="#7d8896"> · e455efb</tspan>
   </text>
   <rect x="56" y="84" width="95" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
   <text x="104" y="99" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">pytest · e2e</text>
@@ -60,7 +60,7 @@
   <text x="28" y="282" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#7db4ff">04</text>
   <text x="56" y="282"><tspan font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e8edf3">jaivalsaija.dev</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">  ·  web</tspan></text>
   <text x="832" y="282" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
-    <tspan fill="#7fc08a">✓ ci passing</tspan><tspan fill="#7d8896"> · 42f5fbf</tspan>
+    <tspan fill="#7fc08a">✓ ci passing</tspan><tspan fill="#7d8896"> · 4c7ce2a</tspan>
   </text>
   <rect x="56" y="294" width="146" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
   <text x="129" y="309" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">types · lint · tests</text>
@@ -92,7 +92,7 @@
   <text x="28" y="422" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#7db4ff">06</text>
   <text x="56" y="422"><tspan font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e8edf3">payably</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#aab3bf">  ·  web</tspan></text>
   <text x="832" y="422" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">
-    <tspan fill="#7fc08a">✓ ci passing</tspan><tspan fill="#7d8896"> · bf4803b</tspan>
+    <tspan fill="#7fc08a">✓ ci passing</tspan><tspan fill="#7d8896"> · 34c2f34</tspan>
   </text>
   <rect x="56" y="434" width="121" height="22" rx="4" fill="#13161b" stroke="#1e232b" />
   <text x="117" y="449" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e8edf3">lint · unit · db</text>
